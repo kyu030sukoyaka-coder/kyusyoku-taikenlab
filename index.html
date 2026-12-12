@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f6f2e8">
+<title>給食はかせ デジタルラボ</title>
+<style>
+:root{
+  --ink:#203a34; --muted:#66756f; --paper:#fffdf8; --line:#d8ddd8;
+  --gold:#d2a73d; --orange:#c87948; --green:#5f8e72; --blue:#6488a4;
+}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic",Meiryo,sans-serif;color:var(--ink);background:#f6f2e8}
+body{
+ background:
+ radial-gradient(circle at 10% 0%,#fff7d8 0 15%,transparent 16%),
+ radial-gradient(circle at 100% 100%,#e7f3ea 0 18%,transparent 19%),
+ #f6f2e8;
+}
+.wrap{max-width:1120px;margin:auto;padding:34px 24px 28px}
+header{text-align:center;margin-bottom:26px}
+.kicker{font-weight:800;letter-spacing:.08em;color:var(--green);margin:0 0 7px}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.12;margin:0 0 10px}
+.lead{font-size:clamp(18px,2.4vw,24px);line-height:1.55;margin:0;color:#4e5e58}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:30px}
+.card{
+ min-height:245px;padding:22px;border-radius:22px;background:var(--paper);
+ border:2px solid var(--line);box-shadow:0 7px 20px rgba(38,57,49,.08);
+ display:flex;flex-direction:column;justify-content:space-between;
+}
+.card a{text-decoration:none;color:inherit}
+.head{display:flex;gap:14px;align-items:flex-start}
+.num{
+ flex:0 0 48px;width:48px;height:48px;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;color:white;
+ font-size:24px;font-weight:900
+}
+.card h2{font-size:clamp(24px,3vw,32px);line-height:1.25;margin:2px 0 10px}
+.card p{font-size:17px;line-height:1.55;color:var(--muted);margin:0}
+.tag{display:inline-block;margin-top:8px;padding:5px 9px;border-radius:999px;background:#eef2ef;font-size:13px;font-weight:700;color:#506158}
+.go{
+ display:block;margin-top:18px;padding:14px 12px;text-align:center;border-radius:13px;
+ color:#fff;font-size:19px;font-weight:900
+}
+.maff .num,.maff .go{background:var(--gold)}
+.recipe .num,.recipe .go{background:var(--orange)}
+.menu .num,.menu .go{background:var(--green)}
+.video .num{background:var(--blue)}
+.video-links{display:grid;gap:9px;margin-top:15px}
+.video-links a{
+ display:block;padding:12px 13px;border-radius:12px;border:1px solid #cfd8df;
+ background:#f7fafc;font-size:16px;font-weight:800;color:#36556c
+}
+.video-links small{display:block;font-weight:500;color:#637582;margin-top:2px}
+.note{
+ margin:24px auto 0;max-width:830px;padding:14px 17px;border-radius:14px;
+ background:rgba(255,255,255,.85);border:1px solid var(--line);
+ font-size:16px;line-height:1.55;text-align:center
+}
+footer{text-align:center;color:#7d8984;font-size:13px;margin-top:20px}
+@media(max-width:760px){
+ .wrap{padding:24px 14px 20px}
+ .cards{grid-template-columns:1fr}
+ .card{min-height:0}
+}
+</style>
+</head>
+<body>
+<main class="wrap">
+<header>
+  <p class="kicker">SCHOOL LUNCH × FAIR PRICE</p>
+  <h1>給食はかせ<br>デジタルラボ</h1>
+  <p class="lead">やってみたい体験をえらんでね！</p>
+</header>
+
+<section class="cards">
+  <article class="card maff">
+    <div>
+      <div class="head">
+        <span class="num">1</span>
+        <div>
+          <h2>フェアな値段を考えてみよう</h2>
+          <span class="tag">農林水産省 公式サイト</span>
+        </div>
+      </div>
+      <p>農林水産省「値段のないスーパーマーケット」で、みんなにとってフェアな値段を考えます。</p>
+    </div>
+    <a class="go" href="https://nedannonai-supermarket.maff.go.jp/">農林水産省サイトで体験する →</a>
+  </article>
+
+  <article class="card recipe">
+    <div>
+      <div class="head">
+        <span class="num">2</span>
+        <div><h2>給食レシピ診断</h2></div>
+      </div>
+      <p>質問に答えると、あなたにおすすめの給食レシピが見つかります。</p>
+    </div>
+    <a class="go" href="recipe-check.html">診断する →</a>
+  </article>
+
+  <article class="card menu">
+    <div>
+      <div class="head">
+        <span class="num">3</span>
+        <div><h2>給食献立チャレンジ！</h2></div>
+      </div>
+      <p>きみも管理栄養士。栄養バランスと予算を考えて、給食を組み立てよう。</p>
+    </div>
+    <a class="go" href="menu-game.html">ゲームをする →</a>
+  </article>
+
+  <article class="card video">
+    <div>
+      <div class="head">
+        <span class="num">4</span>
+        <div><h2>動画で学ぼう！</h2></div>
+      </div>
+      <p>フェアプライスについて、動画やアニメでも見てみよう。</p>
+      <div class="video-links">
+        <a href="https://www.youtube.com/playlist?list=PLMvvhD9xvwfklzPC7J8MuKIkNgjLc_x9q">
+          フェアプライス会議
+          <small>YouTube 再生リスト</small>
+        </a>
+        <a href="https://www.youtube.com/playlist?list=PLMvvhD9xvwfnL5xW6sj1Z9SV_0OUVyGBm">
+          フェアプライスプロジェクト
+          <small>YouTube 再生リスト</small>
+        </a>
+        <a href="https://www.maff.go.jp/j/shokusan/fair-price-project/">
+          あはれ！名作くん 学べるアニメ
+          <small>農林水産省 フェアプライスプロジェクト公式ページ</small>
+        </a>
+      </div>
+    </div>
+  </article>
+</section>
+
+<p class="note">混んでいるときは、1人10分くらいを目安に交代してね。</p>
+<footer>つくば給食はかせ × ライブラリーピクニック</footer>
+</main>
+</body>
+</html>
